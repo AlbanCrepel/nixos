@@ -36,7 +36,7 @@
 
   # System-wide fonts
   fonts.packages = with pkgs; [
-    (nerdfonts.override { fonts = [ "JetBrainsMono" ]; })
+    (pkgs.nerd-fonts.jetbrains-mono)
   ];
 
   environment.systemPackages = with pkgs; [
